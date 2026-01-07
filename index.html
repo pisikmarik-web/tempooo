@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tempo | Контент-системы</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/@studio-freight/lenis@1.0.29/dist/lenis.min.js"></script>
+</head>
+<body>
+
+    <div id="ambient-container">
+        <canvas id="ambient-canvas"></canvas>
+    </div>
+
+    <div id="preloader" class="preloader">
+        <div class="loader-content">
+            <span class="loader-percent">0%</span>
+            <div class="loader-line"></div>
+        </div>
+    </div>
+
+    <header>
+        <div class="container header-inner">
+            <a href="#" class="brand">
+                <div class="brand-avatar">
+                    <img src="ava.jpg" alt="TS">
+                </div>
+                <span>Tempo Systems</span>
+            </a>
+
+            <nav class="nav-glass">
+                <a href="#what-you-get" class="nav-btn">Что вы получаете</a>
+                <a href="#projects" class="nav-btn">Портфолио</a>
+                <a href="#clients" class="nav-btn">Наши клиенты</a>
+            </nav>
+
+            <div style="display: flex; align-items: center; gap: 10px;">
+                <a href="https://t.me/krauve" class="cta-btn primary header-cta-sm" target="_blank">Telegram</a>
+                <button id="menu-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero" class="hero section-pad">
+            <div class="container hero-container">
+                <div class="hero-top reveal delay-1">
+                    <h1>Выстраиваем контент-системы и доводим до ваших целей</h1>
+                </div>
+                <div class="hero-layout">
+                    <div class="hero-left reveal delay-2">
+                        <p class="hero-main-desc">
+                            Мы полностью забираем на себя управление контентом для вашего бизнеса.
+                            Вы больше не думаете о сценариях, монтажёрах, правках и о том, что снимать дальше.
+                        </p>
+                        <div class="btn-wrapper">
+                            <a href="https://t.me/krauve" target="_blank" class="cta-btn primary">Написать</a>
+                            <a href="#what-you-get" class="cta-btn secondary">Что вы получаете</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="what-you-get" class="section-pad">
+            <div class="container">
+                <div class="content-wrapper">
+                    <div class="reveal">
+                        <h2 style="margin-bottom: 40px;">ЧТО ИМЕННО МЫ БЕРЕМ НА СЕБЯ:</h2>
+                        <ul class="custom-list">
+                            <li>Забираем у владельца необходимость думать, что снимать и зачем</li>
+                            <li>Сами генерируем идеи и сценарии под конкретный бизнес и текущие цели</li>
+                            <li>Ищем, отбираем и управляем монтажёрами</li>
+                            <li>Улучшаем качество видео и убираем одни и те же повторяющиеся ошибки</li>
+                            <li>Обеспечиваем регулярный и стабильный выход видео без срывов и потери качества</li>
+                            <li>Избавляем клиента от ощущения, что контент - это вечная головная боль</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="reveal delay-1" style="margin-top: 80px;">
+                        <div class="glow-box">
+                            <h3>Контент на любом канале - это игра в вероятности.</h3>
+                            <p>Мы не ждём, пока случайное видео выстрелит. Мы создаём кратчайший путь от текущего состояния до рабочей контент-модели, проверяя идеи через системное тестирование и отбор форматов.</p>
+                        </div>
+                    </div>
+                </div> 
+
+                <div class="reveal delay-2 scroll-hint-wrapper">
+                    <span class="scroll-text">Листайте вниз</span>
+                    <div class="mouse-icon">
+                        <div class="wheel"></div>
+                    </div>
+                    <span class="scroll-text">чтобы увидеть проекты</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section-pad">
+            <div class="container">
+                <h2 class="reveal">Избранные кейсы</h2>
+                
+                <div class="projects-grid reveal delay-1">
+                    <div class="project-card" data-video="video3.mp4">
+                        <div class="proj-img" style="background-image: url('preview3.jpg');"></div>
+                        <video class="proj-video" loop muted playsinline></video>
+                        <div class="proj-info">
+                            <h3>Рилс для Соломина</h3>
+                            <span>Набрал 600к просмотров</span>
+                        </div>
+                    </div>
+
+                    <div class="project-card" data-video="video2.mp4">
+                        <div class="proj-img" style="background-image: url('preview2.jpg');"></div>
+                        <video class="proj-video" loop muted playsinline></video>
+                        <div class="proj-info">
+                            <h3>Рилс для artkelo</h3>
+                            <span>Набрал 100к просмотров после долгого застоя</span>
+                        </div>
+                    </div>
+
+                    <div class="project-card" data-video="video6.mp4">
+                        <div class="proj-img" style="background-image: url('preview6.jpg');"></div>
+                        <video class="proj-video" loop muted playsinline></video>
+                        <div class="proj-info">
+                            <h3>Рилс для davinci</h3>
+                            <span>Экспертный рилс для стоматологии</span>
+                        </div>
+                    </div>
+
+                    <div class="project-card hidden-project" data-video="video4.mp4">
+                        <div class="proj-img" style="background-image: url('preview4.jpg');"></div>
+                        <video class="proj-video" loop muted playsinline></video>
+                        <div class="proj-info">
+                            <h3>Рилс для davinci</h3>
+                            <span>Стоматология</span>
+                        </div>
+                    </div>
+
+                    <div class="project-card hidden-project" data-video="video5.mp4">
+                        <div class="proj-img" style="background-image: url('preview5.jpg');"></div>
+                        <video class="proj-video" loop muted playsinline></video>
+                        <div class="proj-info">
+                            <h3>AIX Promo</h3>
+                            <span>Видеореклама сервиса AIX</span>
+                        </div>
+                    </div>
+
+                    <div class="project-card hidden-project" data-video="video1.mp4">
+                        <div class="proj-img" style="background-image: url('preview1.jpg');"></div>
+                        <video class="proj-video" loop muted playsinline></video>
+                        <div class="proj-info">
+                            <h3>3D Motion</h3>
+                            <span>3D-моушен рилс для artkelo</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="show-more-wrapper">
+                    <button id="show-more-btn" class="show-more-btn">
+                        <span class="btn-text">Показать еще</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section id="clients" class="section-pad">
+            <div class="container">
+                <h2 class="reveal">НАШИ КЛИЕНТЫ</h2>
+                
+                <div class="clients-grid reveal delay-1">
+                    <div class="card client-box">
+                        <div class="client-img"><img src="client1.jpg" alt="Client"></div>
+                        <div class="client-info">
+                            <h4>artkelo</h4>
+                            <p style="margin-bottom:0; font-size: 0.95rem;">Производство премиальных домов и бань, 220к подписчиков в Instagram</p>
+                        </div>
+                    </div>
+                    <div class="card client-box">
+                        <div class="client-img"><img src="client2.jpg" alt="Client"></div>
+                        <div class="client-info">
+                            <h4>davinci</h4>
+                            <p style="margin-bottom:0; font-size: 0.95rem;">Стоматология, которая лечит 90% российского шоу-бизнеса</p>
+                        </div>
+                    </div>
+                    <div class="card client-box">
+                        <div class="client-img"><img src="client3.jpg" alt="Client"></div>
+                        <div class="client-info">
+                            <h4>Глеб Соломин</h4>
+                            <p style="margin-bottom:0; font-size: 0.95rem;">Топ-подкастер, 1млн подписчиков на YouTube</p>
+                        </div>
+                    </div>
+                    <div class="card client-box">
+                        <div class="client-img"><img src="client4.jpg" alt="Client"></div>
+                        <div class="client-info">
+                            <h4>Лев Яловега</h4>
+                            <p style="margin-bottom:0; font-size: 0.95rem;">Авитолог, владелец AIX — сервиса для автоматизации Авито</p>
+                        </div>
+                    </div>
+                    <div class="card client-box">
+                        <div class="client-img"><img src="client5.jpg" alt="Client"></div>
+                        <div class="client-info">
+                            <h4>Flame Sharks</h4>
+                            <p style="margin-bottom:0; font-size: 0.95rem;">Киберспортивная команда по CS2</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="why-us" class="section-pad">
+            <div class="container">
+                <div class="glow-box reveal" style="padding: 80px 60px; width: 100%; max-width: 900px;">
+                    <div class="why-us-wrapper">
+                        <h2 style="margin-bottom: 40px;">ПОЧЕМУ ИМЕННО TEMPO?</h2>
+                        <div class="why-content">
+                            <p class="why-text" style="margin-bottom: 40px;">Мы не обещаем заявки или рост продаж просто ради красивых слов.</p>
+                            <p class="why-text">
+                                Мы выстраиваем управляемую систему и методом тестов находим рабочие форматы именно под вас.<br>
+                                Это отличает нас от 90% исполнителей и агентств, обещающих результат без понимания, как его достичь.
+                            </p>
+                        </div>
+                        <div class="btn-wrapper" style="justify-content: flex-start; margin-top: 50px;">
+                            <a href="https://t.me/krauve" target="_blank" class="cta-btn primary">Обсудить проект</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <span class="copyright">© 2025 Tempo Systems. All rights reserved.</span>
+        </div>
+    </footer>
+
+    <script src="background.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
